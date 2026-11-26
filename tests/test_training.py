@@ -43,7 +43,7 @@ def test_training_reduces_loss(run):
     rows = (root / "out" / "log.csv").read_text().strip().splitlines()[1:]
     first, last = float(rows[0].split(",")[2]), float(rows[-1].split(",")[2])
     assert last < first * 0.5, (first, last)
-    assert result["best_val"] <= last
+    assert result["best_val"] <= last + 1e-4  # log.csv rounds to 4 decimals
 
 
 def test_checkpoint_generate_and_evaluate(run):
