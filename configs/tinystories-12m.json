@@ -1,0 +1,15 @@
+{
+  "data_dir": "data/tinystories",
+  "out_dir": "runs/tinystories-12m",
+  "n_layer": 6,
+  "n_head": 6,
+  "n_embd": 384,
+  "block_size": 256,
+  "dropout": 0.1,
+  "batch_size": 32,
+  "max_iters": 5000,
+  "learning_rate": 0.001,
+  "min_lr": 0.0001,
+  "warmup_iters": 200,
+  "eval_interval": 250
+}

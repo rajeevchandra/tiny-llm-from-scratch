@@ -1,0 +1,22 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "tinyllm"
+version = "0.1.0"
+description = "Build, train, run and evaluate a small language model from scratch - a hands-on course with Colab notebooks."
+readme = "README.md"
+license = { text = "MIT" }
+requires-python = ">=3.10"
+dependencies = ["torch>=2.1", "numpy", "tokenizers>=0.15", "datasets>=2.18", "matplotlib", "tqdm"]
+
+[project.optional-dependencies]
+finetune = ["transformers>=4.45", "peft>=0.12", "accelerate"]
+dev = ["pytest"]
+
+[tool.setuptools]
+packages = ["tinyllm"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

@@ -1,0 +1,7 @@
+# Colab already has torch, numpy and matplotlib installed.
+torch>=2.1
+numpy
+tokenizers>=0.15
+datasets>=2.18
+matplotlib
+tqdm

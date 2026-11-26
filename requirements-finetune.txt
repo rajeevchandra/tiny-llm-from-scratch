@@ -1,0 +1,4 @@
+# Extra packages for lesson 7 (LoRA fine-tuning)
+transformers>=4.45
+peft>=0.12
+accelerate
